@@ -1,0 +1,336 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body{
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+main{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+nav{
+   padding:15px 100px 15px 100px;
+   /* padding-left: 200px;
+   padding-right: 200px;
+   padding-top: 20px;
+   padding-bottom: 20px; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* height: 6%; */
+    
+}
+
+nav .left{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav .left img{
+    margin-right: 20px;
+}
+nav p{
+    font-size: 14px;
+    cursor: pointer;
+}
+nav p:hover{
+    border-bottom: 2px solid black;
+}
+
+nav .right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile{
+    height: 40px;
+    width: 40px;
+    background-image: url(https://images.unsplash.com/photo-1614027164847-1b28cfe1df60?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGlvbnxlbnwwfHwwfHx8MA%3D%3D);
+    background-size: cover;
+    background-position: center ;
+    border-radius: 50px;
+}
+section{
+    position: relative;
+    width: 95%;
+     align-self: center;
+}
+section img{
+    width: 100%;
+    
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 15%;
+    left: 8%;
+
+}
+.content h1{
+    font-size: 35px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+.content p{
+     height: 25px;
+    letter-spacing: 1px;
+}
+.content button{
+    padding: 10px;
+    font-size: 15px;
+    background-color: #0067b8;
+    color: white;
+    width: fit-content  ;
+    border: none;
+}
+.container3{
+    height: 15%;
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container3 .box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+
+}
+.container3 .box p{
+    color: #0067b8;
+    font-weight: 700;
+}
+.container4{
+    padding: 15px 100px 15px 100px ;
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    height: 55%;
+    width: 100%;
+  
+}
+.container4 .box{
+    height:105%;
+    width: 23%;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.26);
+    
+}
+.container4 .box img{
+    width: 100%;
+}
+.container4 .box .text{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    
+    padding: 10px;
+}
+.text h1{
+    font-size: 30px;
+    font-weight: 500;
+}
+.text p{
+   
+    letter-spacing: 0.2px;
+    
+}
+.text button{
+    width: fit-content;
+    padding: 5px 15px;
+    border: none;
+    font-size: 16px;
+    background-color: #0067b8;
+    color: white;
+}
+.container5{
+    height: 60%;
+    width: 100%;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    height: 100%;
+    width: 86.5%;
+    background-image: url(https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Highlight-Hero-Windows11-GlobalLaunch:VP5-1596x600);
+    background-size: cover;
+    /* this image got inserted as a wallpaper */
+    background-position: center;
+    padding-left: 100px;
+}
+.image h1{
+    font-size: 35px;
+    font-weight: 500;
+}
+.image p{
+    font-weight: 400;
+    line-height: 20px;
+}
+.image button{
+    width: fit-content;
+    padding: 10px 15px;
+    border: none;
+    
+    font-size: 15px;
+    background-color: #0067b8;
+
+    color: white;
+}
+#has{
+   margin-left: 6.3%;
+}
+#butt{
+    margin-left: 10px;
+    border: none;
+    padding: 10px 15px;
+    font-size: 13px;
+    background-color: orange;
+}
+.container45{
+    padding: 15px 100px 15px 100px ;
+    align-items: center;
+    display: flex;
+    gap: 40px;
+    height: 55%;
+    width: 100%;
+  
+}
+.container45 .box{
+    height:130%;
+    width: 23%;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.26);
+    
+}
+.container45 .box img{
+    width: 100%;
+}
+.container45 .box .text{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    
+    padding: 10px;
+}
+.container45 .text h1{
+    font-size: 30px;
+    font-weight: 500;
+}
+.container45 .text p{
+   
+    letter-spacing: 0.2px;
+    
+}
+.container45 .text button{
+    width: fit-content;
+    padding: 5px 15px;
+    border: none;
+    font-size: 16px;
+    background-color: #0067b8;
+    color: white;
+}
+.container7{
+    color: white;
+    height: 60%;
+    width: 100%;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.image7{
+    height: 100%;
+    width: 86.5%;
+    background-image: url(https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/Hero-Desktop-AI-Sustainability-Less-Plastic:VP5-1920x600);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 800px;
+}
+.image7 h1{
+    font-size: 35px;
+    font-weight: 500;
+}
+.image7 p{
+    font-weight: 400;
+    line-height: 20px;
+}
+.container7 .image7 button{
+    width: fit-content;
+    border: none;
+    background-color: #0067b8;
+    color: white;
+    padding: 10px 15px;
+    font-size: 15px;
+}
+.socials{
+    height: 15%;
+    padding: 0px 100px;
+    display: flex;
+    align-items: center;
+    
+}
+.socials h4{
+    font-weight: 400;
+}
+.socials .icons{
+    margin-left: 15px;
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+    
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 100px;
+    height: 40%;
+    width: 100%;
+    background-color: #f2f2f2;
+}
+footer .text-box{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+footer .text-box h4{
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #6f6f6f;
+}
+footer .text-box small{
+    font-size: 13px;
+    font-weight: 200px;
+    cursor: pointer;
+    text-transform: capitalize;
+    color: #6f6f6f;
+}
+.text-box small:hover{
+    border-bottom: 2px solid gray;
+    width: fit-content;
+}
